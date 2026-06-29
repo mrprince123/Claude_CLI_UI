@@ -1,0 +1,41 @@
+# ===== Python (backend) =====
+backend/venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime data: SQLite DB + uploaded files (private, regenerated at runtime)
+backend/data/
+
+# ===== Node / frontend =====
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# ===== Env / secrets =====
+.env
+.env.*
+!.env.example
+
+# ===== Tooling / test artifacts =====
+.playwright-mcp/
+test-results/
+playwright-report/
+*.log
+
+# ===== Editors / OS =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Keep documentation screenshots (referenced by the README)
+!docs/screenshots/
